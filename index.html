@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d1c">
+    <meta name="description" content="A little New Year experience to celebrate, reflect and begin again.">
+    <title>Hello, 2027! — A little New Year experience</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <div class="sky__glow sky__glow--one"></div>
+      <div class="sky__glow sky__glow--two"></div>
+      <div class="star-field" id="star-field"></div>
+      <div class="firework firework--one"></div>
+      <div class="firework firework--two"></div>
+    </div>
+
+    <main class="experience">
+      <header class="topbar">
+        <a class="wordmark" href="./" aria-label="Hello, 2027 home">
+          <span class="wordmark__sparkle" aria-hidden="true">✦</span>
+          <span>NEW YEAR, NEW LIGHT</span>
+        </a>
+        <div class="year-mark" aria-label="2027">20<span>27</span></div>
+      </header>
+
+      <div class="progress" aria-label="Experience progress">
+        <div class="progress__top">
+          <span id="progress-label">A little beginning</span>
+          <span id="progress-count">01 <span>/ 04</span></span>
+        </div>
+        <div class="progress__track" aria-hidden="true"><div class="progress__bar" id="progress-bar"></div></div>
+      </div>
+
+      <div class="screens" id="screens">
+        <section class="screen screen--welcome is-active" data-screen="welcome" aria-labelledby="welcome-title">
+          <div class="welcome-layout">
+            <div class="welcome-copy">
+              <p class="eyebrow"><span class="eyebrow__line"></span> A fresh page awaits</p>
+              <h1 id="welcome-title">Hello,<br><span>2027!</span></h1>
+              <p class="welcome-tagline">A little New Year experience to celebrate, reflect and begin again.</p>
+              <button class="button button--primary" type="button" data-go="name">
+                Start Your New Year Experience <span aria-hidden="true">✧</span>
+              </button>
+              <p class="welcome-note"><span aria-hidden="true">✦</span> Made for the moments that matter</p>
+            </div>
+            <div class="year-art" aria-hidden="true">
+              <div class="year-art__orbit year-art__orbit--outer"></div>
+              <div class="year-art__orbit year-art__orbit--inner"></div>
+              <div class="year-art__halo"></div>
+              <div class="year-art__year">2027</div>
+              <div class="year-art__label">A YEAR OF<br>POSSIBILITY</div>
+              <span class="year-art__star year-art__star--a">✦</span>
+              <span class="year-art__star year-art__star--b">✧</span>
+              <span class="year-art__star year-art__star--c">✦</span>
+              <span class="year-art__star year-art__star--d">✧</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="name" aria-labelledby="name-title" hidden>
+          <div class="step-card step-card--narrow">
+            <p class="eyebrow"><span class="eyebrow__line"></span> Your story starts here</p>
+            <h2 id="name-title">First things first...<br><span>What should we call you?</span></h2>
+            <p class="step-description">This little wish is just for you.</p>
+            <form id="name-form" novalidate>
+              <label class="input-label" for="visitor-name">Your name</label>
+              <input id="visitor-name" name="name" type="text" autocomplete="given-name" maxlength="60" placeholder="Enter your name" required aria-describedby="name-error">
+              <p class="form-error" id="name-error" role="alert"></p>
+              <button class="button button--primary button--wide" type="submit">Continue <span aria-hidden="true">→</span></button>
+            </form>
+            <button class="text-button" type="button" data-go="welcome">← Back</button>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="vibe" aria-labelledby="vibe-title" hidden>
+          <div class="step-card">
+            <p class="eyebrow"><span class="eyebrow__line"></span> Set an intention</p>
+            <h2 id="vibe-title">What are you wishing for<br><span>in 2027?</span></h2>
+            <p class="step-description">Pick the feeling you want to carry into your year.</p>
+            <div class="vibe-grid" id="vibe-options" role="radiogroup" aria-label="Choose your 2027 wish">
+              <button class="vibe-card" type="button" role="radio" aria-checked="false" data-vibe="growth">
+                <span class="vibe-card__icon" aria-hidden="true">🌱</span><span class="vibe-card__copy"><strong>Growth</strong><small>I want to learn, improve and become a better version of myself.</small></span><span class="vibe-card__check" aria-hidden="true">✓</span>
+              </button>
+              <button class="vibe-card" type="button" role="radio" aria-checked="false" data-vibe="adventure">
+                <span class="vibe-card__icon" aria-hidden="true">🌍</span><span class="vibe-card__copy"><strong>Adventure</strong><small>I want to explore new things and step outside my comfort zone.</small></span><span class="vibe-card__check" aria-hidden="true">✓</span>
+              </button>
+              <button class="vibe-card" type="button" role="radio" aria-checked="false" data-vibe="peace">
+                <span class="vibe-card__icon" aria-hidden="true">🕊️</span><span class="vibe-card__copy"><strong>Peace</strong><small>I want a calmer, happier and more balanced year.</small></span><span class="vibe-card__check" aria-hidden="true">✓</span>
+              </button>
+              <button class="vibe-card" type="button" role="radio" aria-checked="false" data-vibe="success">
+                <span class="vibe-card__icon" aria-hidden="true">🚀</span><span class="vibe-card__copy"><strong>Success</strong><small>I want to achieve my goals and make my efforts count.</small></span><span class="vibe-card__check" aria-hidden="true">✓</span>
+              </button>
+              <button class="vibe-card" type="button" role="radio" aria-checked="false" data-vibe="memories">
+                <span class="vibe-card__icon" aria-hidden="true">✨</span><span class="vibe-card__copy"><strong>Beautiful Memories</strong><small>I want to enjoy life and create unforgettable memories.</small></span><span class="vibe-card__check" aria-hidden="true">✓</span>
+              </button>
+            </div>
+            <p class="form-error" id="vibe-error" role="alert"></p>
+            <div class="step-actions">
+              <button class="text-button" type="button" data-go="name">← Back</button>
+              <button class="button button--primary" id="reveal-button" type="button">Reveal My Surprise <span aria-hidden="true">✧</span></button>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen screen--reveal" data-screen="reveal" aria-labelledby="reveal-title" aria-live="polite" hidden>
+          <div class="reveal-scene">
+            <p class="eyebrow eyebrow--center"><span class="eyebrow__line"></span> A little moment, just for you <span class="eyebrow__line"></span></p>
+            <h2 id="reveal-title">A little something for you,<br><span id="reveal-name"></span>...</h2>
+            <div class="gift" id="gift" aria-hidden="true">
+              <div class="gift__spark gift__spark--one">✦</div><div class="gift__spark gift__spark--two">✧</div>
+              <div class="gift__glow"></div>
+              <div class="gift__box"><div class="gift__ribbon"></div><div class="gift__bow"></div></div>
+              <div class="gift__lid"><div class="gift__lid-ribbon"></div></div>
+            </div>
+            <p class="reveal-caption" id="reveal-caption">A wish, wrapped in a little wonder.</p>
+          </div>
+        </section>
+
+        <section class="screen" data-screen="result" aria-labelledby="greeting-title" hidden>
+          <div class="result-layout">
+            <div class="greeting-card">
+              <div class="greeting-card__top"><span>✦ A NEW YEAR WISH ✦</span><span class="greeting-card__confetti" aria-hidden="true">✧</span></div>
+              <p class="eyebrow"><span class="eyebrow__line"></span> Your next chapter begins</p>
+              <h2 id="greeting-title">Happy New Year,<br><span id="greeting-name"></span>! <span class="greeting-emoji" aria-hidden="true">🎉</span></h2>
+              <div class="wish-divider"><span>✧</span></div>
+              <p class="greeting-message" id="greeting-message"></p>
+              <p class="blank-page">Your 2027 is a blank page.<br><strong>Make it a beautiful story.</strong></p>
+              <p class="wish-signoff">With hope for all that's ahead <span aria-hidden="true">♡</span></p>
+            </div>
+            <aside class="challenge-card" aria-labelledby="challenge-title">
+              <div class="challenge-card__icon" aria-hidden="true">✦</div>
+              <p class="eyebrow">A little challenge for you</p>
+              <h3 id="challenge-title">Your first little step</h3>
+              <p class="challenge-copy" id="challenge-copy" aria-live="polite"></p>
+              <button class="button button--outline button--wide" id="another-challenge" type="button"><span aria-hidden="true">↻</span> Give Me Another Challenge</button>
+            </aside>
+            <div class="result-actions">
+              <button class="button button--primary" id="share-button" type="button"><span aria-hidden="true">↗</span> Share My New Year Wish</button>
+              <button class="button button--soft" id="copy-button" type="button"><span aria-hidden="true">▢</span> Copy my wish</button>
+              <button class="text-button" id="restart-button" type="button">Start Again <span aria-hidden="true">↺</span></button>
+              <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <footer class="footer"><span>Made with <span class="footer__heart" aria-label="love">♥</span> to welcome 2027.</span><span class="footer__sparkle" aria-hidden="true">✧</span></footer>
+    </main>
+    <div class="celebration" id="celebration" aria-hidden="true"></div>
+  </body>
+</html>
